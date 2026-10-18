@@ -51,7 +51,7 @@ the topics to watch for.
 
 | # | File | Weeks | Concepts | Done |
 |---|------|-------|----------|------|
-| 1 | `receipt.py` | 0–1 | input, types, functions returning values, f-string formatting, conditionals | ☐ |
+| 1 | `receipt.py` | 0–1 | input, types, functions returning values, f-string formatting, conditionals | X |
 | 2 | `nutrition.py` | 2 | dicts, case-insensitive lookup | ☐ |
 | 3 | `acronym.py` | 2 | loops, lists, string methods, building a result | ☐ |
 | 4 | `votes.py` | 2–3 | dicts as counters, `EOFError`, sorting, ties | ☐ |
