@@ -24,3 +24,22 @@ Complementary metal-oxide semiconductor → CMOS
 
 Reflect: where did you store the small words, and why that data type?
 '''
+
+
+def main():
+    phrase = input("Phrase: ")
+    print(acronym(phrase))
+
+def acronym(sentence):
+    sentence = sentence.upper()
+    unwatned_words = ["AND", "OF", "THE", "A", "AN"]
+    words = sentence.split(" ")
+    list_acronym = []
+    for word in words:
+        if word not in unwatned_words:
+          list_acronym.append(word[0:1])
+    result = "".join(list_acronym)
+    return result
+
+if __name__ == "__main__":
+    main()
